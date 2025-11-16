@@ -9,7 +9,7 @@
   "author": "Sayam Sethi",
   "license": "ISC",
   "devDependencies": {
-    "eslint": "^6.7.2",
+    "eslint": "^9.39.1",
     "eslint-config-jquery": "^2.0.0",
     "eslint-config-standard": "^14.1.0",
     "eslint-plugin-import": "^2.18.2",
